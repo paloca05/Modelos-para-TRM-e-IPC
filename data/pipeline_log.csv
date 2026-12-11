@@ -159,3 +159,4 @@ timestamp,script,estado,filas_procesadas,detalle
 2026-12-08T02:46:41.264870,extraer_trm.py,SIN_DATOS,0,Sin datos para 2026-12-07–2026-12-07
 2026-12-08T23:54:26.389556,extraer_trm.py,SIN_DATOS,0,Sin datos para 2026-12-07–2026-12-07
 2026-12-10T03:55:55.842565,extraer_trm.py,SIN_DATOS,0,Sin datos para 2026-12-09–2026-12-09
+2026-12-11T06:23:11.764316,extraer_trm.py,OK,1,Rango: 2026-12-10 a 2026-12-10
